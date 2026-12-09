@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-233532-9984-JRSOverlapNonTightFromTen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Corollary 5.4 guarantees that $n$ pure states are antidistinguishable if every pair with distinct indices has absolute inner product at most $c_n=\\sqrt{(n-2)/(2(n-1))}$. Section 6 asks about the tightness of this bound for $n\\ge 5$. In the range $n\\ge10$, is it the case that for every $n$ there exists a real $\\varepsilon>0$ such that, in every finite dimension $d$, any family of $n$ unit vectors $\\psi_0,\\ldots,\\psi_{n-1}\\in\\mathbb C^d$ satisfying\n\n$$|\\langle\\psi_i,\\psi_j\\rangle|^2\\le \\frac{n-2}{2(n-1)}+\\varepsilon\\qquad(i\\ne j)$$\n\nis antidistinguishable?\n\nEquivalently, for each $n\\ge10$, the bound fails to be tight, where tightness means that every $\\varepsilon>0$ admits a family satisfying the displayed overlap bound and having no antidistinguishing measurement.",
+          "title": "Is the antidistinguishability overlap bound non-tight for every n ≥ 10?",
+          "value": "A positive increase in the sufficient overlap bound for each n ≥ 10 improves the simple pairwise test for perfect quantum state exclusion, uniformly over the ambient dimension."
+        },
+        "zh": {
+          "statement": "推论 5.4 保证，只要 $n$ 个纯量子态中任意不同指标对应的态的内积模长均不超过 $c_n=\\sqrt{(n-2)/(2(n-1))}$，这组态就具有反可区分性。第 6 节询问 $n\\ge5$ 时该界是否紧。在 $n\\ge10$ 的范围内，是否对每个 $n$ 都存在实数 $\\varepsilon>0$，使得任意有限维数 $d$ 中满足下列不等式的 $n$ 个单位向量 $\\psi_0,\\ldots,\\psi_{n-1}\\in\\mathbb C^d$ 构成的态族都具有反可区分性？\n\n$$|\\langle\\psi_i,\\psi_j\\rangle|^2\\le \\frac{n-2}{2(n-1)}+\\varepsilon\\qquad(i\\ne j)$$\n\n等价地，对每个 $n\\ge10$，该界均非紧。这里紧性指对任意 $\\varepsilon>0$，都存在满足上述重叠上界且不存在反可区分测量的态族。",
+          "title": "纯量子态反可区分性的重叠上界在 n ≥ 10 时是否均非紧",
+          "value": "对每个 n ≥ 10 提高反可区分性的充分重叠上界，可以统一地改进基于成对内积的完美量子态排除判据，适用于任意环境维数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Nathaniel Johnston",
+          "Vincent Russo",
+          "Jamie Sikora"
+        ],
+        "locator": "Section 6, “Tightness of these bounds”, printed and PDF pp. 16–17, especially the last paragraph on p. 17: “We still do not know whether or not Corollary 5.4 is tight when n ≥ 5.” This entry treats n ≥ 10.",
+        "path": "README.md",
+        "prior_credit": "Johnston, Russo and Sikora establish the sufficient bound in Corollary 5.4 and prove tightness for 2 ≤ n ≤ 4 in Section 6. TrureTuring’s fixed result proves non-tightness for every n ≥ 10, using a uniform positive squared-overlap margin of (n−9)/(16n(n−1)(n−3)). The fixed declaration leaves the five cases n = 5, 6, 7, 8, 9 unresolved.",
+        "revision": "11ac058bc021814540c152860b8a2e3593da3148",
+        "sha256": "9cc67951f990b7fbcdb2f425e350938c0a3b54af8443d00455ef14468a613dba"
+      },
+      "state": "preparing",
+      "target_digest": "7805a2d91b5efc048faaa389193e4b6ee3b3441c84430aa53cb3417686608f31"
+    }
+  }
 }
