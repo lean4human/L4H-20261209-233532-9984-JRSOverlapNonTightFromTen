@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The target starts at n = 10 inclusively. The paper settles n = 2, 3, 4 and the five cases n = 5 through 9 lie outside the frozen scope.",
+      "clause": "source-range",
+      "conclusion": "The frozen target asks for the non-tightness direction through ¬ JRS.IsTight n at each admissible n.",
+      "definitions": "The tightness predicate refers to the sufficient absolute-overlap bound in Corollary 5.4, expressed using its squared threshold in Lean.",
+      "dependencies": "The source question is on printed and PDF page 17, following the discussion of Example 6.1 and Figure 3.",
+      "hypotheses": "For the registered proposition the outer hypothesis is 10 ≤ n. The state-family hypotheses appear inside JRS.IsTight.",
+      "nonvacuity": "The range contains n = 10 and every larger natural number. In each case orthonormal families exist in dimension n.",
+      "quantifiers": "The paper asks about tightness for n ≥ 5. The registered proposition quantifies over each natural n in the selected range n ≥ 10.",
+      "scope_and_credit": "Johnston, Russo and Sikora pose the n ≥ 5 question. The n ≥ 10 restriction follows the registered TrureTuring settlement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The paper takes d positive. With n ≥ 10, Fin n has an index and the zero space for d = 0 has no unit vector.",
+      "clause": "unit-state-domain",
+      "conclusion": "The family in the counterexample definition belongs to the same complex pure-state domain used by the paper.",
+      "definitions": "Fin d gives d complex coordinates and EuclideanSpace equips them with the standard Hermitian inner product and Euclidean norm.",
+      "dependencies": "Section 2 on page 3 defines pure states and the finite complex ambient space. The target uses Mathlib EuclideanSpace and norm.",
+      "hypotheses": "Each indexed vector has norm one. The source’s formulation and registered target use arbitrary finite dimensions.",
+      "nonvacuity": "For each permitted n, the standard coordinate basis in complex dimension n is an admissible unit-state family with zero off-diagonal overlaps.",
+      "quantifiers": "The witness in the tightness predicate includes an arbitrary finite dimension and n indexed states, with unit norm required at every index.",
+      "scope_and_credit": "The unit-state convention is from Johnston, Russo and Sikora. The target indexes the family from zero through n−1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero individual effects are permitted by positive semidefiniteness. The sum-to-identity condition applies to the whole indexed family.",
+      "clause": "povm-definition",
+      "conclusion": "The existential witness gives a POVM with probability zero for obtaining outcome i when the system is in state i.",
+      "definitions": "Matrix PosSemidef gives positive semidefinite effects, the finite matrix sum is the identity, and star followed by the dot product implements the conjugate transpose.",
+      "dependencies": "The identity sum and positive effects come from Section 2 on page 3. Equation (1) and Section 2.1 identify the zero Born quadratic form.",
+      "hypotheses": "Each M i has complex entries and shape d by d. The states are the unit vectors supplied by the surrounding state-family condition.",
+      "nonvacuity": "For a coordinate basis with n ≥ 10, the coordinate projectors assigned by a cyclic shift give positive effects with identity sum and zero matching quadratic forms.",
+      "quantifiers": "There exists a family of n effects, and positivity and the Born exclusion equation apply to each of the n indices.",
+      "scope_and_credit": "The predicate uses the antidistinguishability definition stated by Johnston, Russo and Sikora on pages 1 and 3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 10 the denominator is positive. The diagonal is excluded from the cap and the inequality on off-diagonal entries is weak.",
+      "clause": "squared-overlap-cap",
+      "conclusion": "At ε = 0 this is the squared form of the sufficient source cap, and at ε > 0 it expresses the proposed enlargement.",
+      "definitions": "JRS.cSq n is the real ratio (n−2)/(2(n−1)), which equals the square of the threshold in equation (17).",
+      "dependencies": "Corollary 5.4 and equation (17) on page 15 give the baseline cap. The Lean target uses inner over ℂ and norm squared.",
+      "hypotheses": "A pair is tested when i ≠ j, and its squared overlap may equal the threshold plus the real increment ε.",
+      "nonvacuity": "For n ≥ 10 the baseline threshold is positive, so any orthonormal family satisfies the cap for every positive increment.",
+      "quantifiers": "For every ordered pair of indices in Fin n, a distinctness implication applies the same inequality to that pair.",
+      "scope_and_credit": "The baseline cap comes from Johnston, Russo and Sikora. The squared positive-margin convention is the one used in the registered subrange.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The margin is allowed to depend on n and is uniform over d and the family. Zero margin is the baseline sufficient condition already proved in the paper.",
+      "clause": "margin-equivalence-and-uniformity",
+      "conclusion": "Classically, the negated counterexample condition yields a strictly positive margin under which every qualifying family is antidistinguishable.",
+      "definitions": "An absolute increment η > 0 becomes (c_n + η)² − c_n² after squaring. A squared increment ε > 0 becomes √(c_n² + ε) − c_n.",
+      "dependencies": "The equivalence uses order on nonnegative reals and classical quantifier negation. The frozen target also permits non-circulant Gram matrices.",
+      "hypotheses": "On n ≥ 10, c_n > 0 and both the overlap magnitude and the perturbed cap are nonnegative, so squaring preserves their order.",
+      "nonvacuity": "The margin is strictly positive and therefore raises the squared threshold. Orthonormal families witness that the resulting premise can hold.",
+      "quantifiers": "For fixed n, IsTight requires a witness dimension and family for every real ε > 0. Its negation gives a margin chosen before the dimension and family.",
+      "scope_and_credit": "Section 6 asks about tightness of the bound for general families. The positive-margin reformulation specializes the question to n ≥ 10.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All natural n ≥ 10 are covered. The five independently meaningful values n = 5, 6, 7, 8, 9 are beyond the declaration’s range.",
+      "clause": "non-tightness-conclusion",
+      "conclusion": "The Lean proposition asserts non-tightness in the chosen range and wishpool_solution supplies a proof of that same proposition.",
+      "definitions": "A counterexample must have unit norms, obey the perturbed cap at every distinct pair, and fail to admit the defining POVM.",
+      "dependencies": "The pinned upstream claim is at line 883 and result at lines 918–920. The quantitative theorem is stated at lines 905–911.",
+      "hypotheses": "The family conditions are normalization and the squared pairwise cap. Ambient dimension and Gram matrix shape remain arbitrary.",
+      "nonvacuity": "The pinned result uses a positive δ(n) and applies the quantitative theorem to the hypothetical counterexample at that very margin.",
+      "quantifiers": "For each n ≥ 10 the target negates the universal-over-positive-margins counterexample predicate, with no dimension fixed in advance.",
+      "scope_and_credit": "The question comes from the 2025 paper. The proof of this frozen subrange is credited to the pinned TrureTuring result.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c6aad338084631d57377bc7105160df91fbd802c952b79c06f41e35703f8a7fd",
+  "repository": "lean4human/L4H-20261209-233532-9984-JRSOverlapNonTightFromTen",
+  "reviewer_operation": "site-review-83FbE7kLYtIC5JpXfs9K9do34LMU1uHcx3Tu3NLloIc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the frozen README and Lean target with the open question in the final paragraph of Section 6 on page 17, the exact cap in Corollary 5.4 and equation (17) on page 15, and the state and POVM definitions on pages 1 and 3. The clauses cover the selected range, normalization, ambient domain, POVM, off-diagonal inequality, and equivalent quantifier formulations of non-tightness. Both accepted language versions express those same obligations.",
+  "source_digest": "9cc67951f990b7fbcdb2f425e350938c0a3b54af8443d00455ef14468a613dba",
+  "target_id": "proposition"
+}
