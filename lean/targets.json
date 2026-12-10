@@ -24,6 +24,30 @@
           "value": "对每个 n ≥ 10 提高反可区分性的充分重叠上界，可以统一地改进基于成对内积的完美量子态排除判据，适用于任意环境维数。"
         }
       },
+      "review": {
+        "boundary_cases": "The range includes n = 10. Dimension zero adds no unit-state families in this range. Equality at the cap is permitted and the diagonal is outside the cap hypothesis.",
+        "correspondence": {
+          "conclusion": "Non-tightness means that for each n ≥ 10 some strictly positive squared-overlap increment forces antidistinguishability for every qualifying family.",
+          "correspondence": "The square of the cap in Corollary 5.4 is JRS.cSq n. Squaring and taking the positive square root transport the positive increment. Classical negation of JRS.IsTight gives the uniform guarantee.",
+          "definitions": "Section 2 and Section 2.1 specify finite-dimensional complex unit states and a POVM whose matching Born probabilities vanish. JRS.IsAntidistinguishable uses these conditions.",
+          "hypotheses": "For each n ≥ 10, the states are n indexed unit vectors in an arbitrary finite complex dimension and the squared inner-product cap holds for distinct indices.",
+          "reviewer": "site-review-83FbE7kLYtIC5JpXfs9K9do34LMU1uHcx3Tu3NLloIc",
+          "scope": "The frozen target covers n ≥ 10, with the original question’s n = 5, 6, 7, 8, 9 cases outside that range. The Gram matrix may be non-circulant.",
+          "source_statement": "Section 6 asks about tightness of Corollary 5.4 for n ≥ 5. The frozen README and target select the subrange n ≥ 10."
+        },
+        "dependencies": "The frozen proposition imports Mathlib for Euclidean spaces, complex inner products, matrix positivity and finite sums. The review traces the definitions to Sections 2 and 2.1 and the cap to equation (17).",
+        "domains": "Use natural n and finite dimension d, states in EuclideanSpace ℂ (Fin d), and n complex square matrices indexed by Fin d.",
+        "evidence": {
+          "audit_sha256": "a354da5f4b4ca632885ae628b63712f0195d1572e5583e41f0a3576a519dae4c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c6aad338084631d57377bc7105160df91fbd802c952b79c06f41e35703f8a7fd"
+        },
+        "nonvacuity": "Taking d = n and the coordinate basis supplies an eligible family, since its distinct-index inner products vanish. The existential margin must be strictly positive.",
+        "preparer": "site-publication-11ac058bc021814540c152860b8a2e3593da3148",
+        "reviewer": "site-review-83FbE7kLYtIC5JpXfs9K9do34LMU1uHcx3Tu3NLloIc",
+        "source_sha256": "9cc67951f990b7fbcdb2f425e350938c0a3b54af8443d00455ef14468a613dba",
+        "target_digest": "7805a2d91b5efc048faaa389193e4b6ee3b3441c84430aa53cb3417686608f31"
+      },
       "source": {
         "authors": [
           "Nathaniel Johnston",
@@ -36,7 +60,7 @@
         "revision": "11ac058bc021814540c152860b8a2e3593da3148",
         "sha256": "9cc67951f990b7fbcdb2f425e350938c0a3b54af8443d00455ef14468a613dba"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7805a2d91b5efc048faaa389193e4b6ee3b3441c84430aa53cb3417686608f31"
     }
   }
